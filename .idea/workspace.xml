@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="da9d6e52-584c-47b0-9eba-519cc178d3e3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Games/Games.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../HTTP/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/api/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/db/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Maven/Maven/service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/Magics DRY SOLID/Magics DRY SOLID.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/People/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/People/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/People/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/People/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/People/People.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../People/People/src/People.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/ClientHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/ClientHandler.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="35t3a4K0t5s9LVVaLnsaBT8lwcu" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Users/user/Desktop/HTTPandthemodernWeb/src/main/java/Main.java"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="da9d6e52-584c-47b0-9eba-519cc178d3e3" name="Changes" comment="" />
+      <created>1763915601913</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763915601913</updated>
+    </task>
+    <servers />
+  </component>
+</project>

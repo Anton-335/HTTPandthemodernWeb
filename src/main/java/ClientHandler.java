@@ -27,17 +27,20 @@ public class ClientHandler implements Runnable {
                 BufferedOutputStream out = new BufferedOutputStream(socket.getOutputStream())
         ) {
             String requestLine = in.readLine();
-            if (requestLine == null) {
+            if (requestLine == null || requestLine.isEmpty()) {
                 return;
             }
 
-            String[] parts = requestLine.split(" ");
-            if (parts.length != 3) {
+            Request request;
+            try {
+                request = new Request(requestLine);
+            } catch (IllegalArgumentException e) {
                 respondWithError(out, 400, "Bad Request");
                 return;
             }
 
-            String path = parts[1];
+            String path = request.getPath(); // ← только путь, без query!
+
             if (!VALID_PATHS.contains(path)) {
                 respondWithError(out, 404, "Not Found");
                 return;
@@ -55,13 +58,14 @@ public class ClientHandler implements Runnable {
             }
 
             if ("/classic.html".equals(path)) {
-                handleClassicHtml(out, filePath, mimeType);
+                handleClassicHtml(out, filePath, mimeType, request);
             } else {
                 sendStaticFile(out, filePath, mimeType);
             }
 
         } catch (Exception e) {
             System.err.println("Error handling client: " + e.getMessage());
+            e.printStackTrace();
         } finally {
             try {
                 socket.close();
@@ -83,9 +87,18 @@ public class ClientHandler implements Runnable {
         out.flush();
     }
 
-    private void handleClassicHtml(BufferedOutputStream out, Path filePath, String mimeType) throws IOException {
+    private void handleClassicHtml(BufferedOutputStream out, Path filePath, String mimeType, Request request)
+            throws IOException {
         String template = Files.readString(filePath);
-        String contentStr = template.replace("{time}", LocalDateTime.now().toString());
+
+
+        String name = request.getQueryParam("name");
+        String time = LocalDateTime.now().toString();
+
+        String contentStr = template
+                .replace("{time}", time)
+                .replace("{name}", name != null ? name : "Anonymous");
+
         byte[] content = contentStr.getBytes();
 
         String header = String.format(
